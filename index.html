@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KI-Bilder</title>
+<meta name="theme-color" content="#12141c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="KI-Bilder">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,system-ui,sans-serif;background:#12141c;color:#f2f3f7;padding:16px 16px 40px;max-width:760px;margin:0 auto}
+h1{font-size:28px;margin:8px 0 4px}.sub{color:#aab0c0;margin:0 0 14px;line-height:1.45}
+.card{background:#1c1f2a;border:1px solid #2c3040;border-radius:16px;padding:16px;margin:14px 0}
+label{display:block;font-weight:700;margin:14px 0 8px}label:first-child{margin-top:0}
+textarea,input,select{width:100%;font-size:17px;padding:13px;border-radius:12px;border:1px solid #3a3f52;background:#12141c;color:#fff}
+textarea{min-height:110px;resize:vertical}
+button{font-size:17px;font-weight:700;border:0;border-radius:12px;padding:14px 16px;background:#2c3040;color:#fff;cursor:pointer;min-height:52px}
+button:active{transform:scale(.98)}button:disabled{opacity:.5}
+.primary{background:linear-gradient(135deg,#7c5cff,#00b8a9);width:100%;font-size:20px;padding:17px}
+.danger{background:#5a2430}.ghost{background:#242837}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{padding:10px 13px;border-radius:999px;background:#242837;font-size:15px;min-height:44px}
+.chip.sel{background:#7c5cff}
+.mode{padding:12px;border-radius:12px;background:#242837;line-height:1.45}.mode b{color:#7ee8d8}
+.warn{background:#3a2f18;border:1px solid #6b551f;color:#ffe1a0;padding:12px;border-radius:12px;line-height:1.5;font-size:15px}
+.err{background:#4a1f28;border:1px solid #8a3444;color:#ffd7dd;padding:13px;border-radius:12px;line-height:1.5;display:none}
+.ok{color:#7ee8d8}.small{font-size:14px;color:#aab0c0;line-height:1.5}
+#resultWrap{display:none;text-align:center}#resultImg{max-width:100%;border-radius:14px}
+#loading{display:none;text-align:center;padding:24px}.spin{width:54px;height:54px;border:6px solid #2c3040;border-top-color:#7c5cff;border-radius:50%;margin:0 auto 14px;animation:s 1s linear infinite}
+@keyframes s{to{transform:rotate(360deg)}}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.gal figure{margin:0;background:#242837;border-radius:12px;padding:8px}.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.gal figcaption{font-size:13px;color:#c9cedb;margin:7px 0;line-height:1.35;word-break:break-word}
+.gal button{font-size:14px;padding:9px;min-height:42px}
+details summary{font-weight:700;font-size:18px;cursor:pointer;padding:6px 0}
+ol,ul{line-height:1.6;padding-left:22px}a{color:#8fd8ff}
+.hist button{display:block;width:100%;text-align:left;margin:7px 0;font-weight:400;background:#242837}
+</style>
+</head>
+<body>
+<h1>🎨 KI-Bilder</h1>
+<p class="sub">Beschreibe ein Bild auf Deutsch – die KI erstellt es für dich.</p>
+<div class="warn">🌐 <b>Internet nötig:</b> Die Bilder entstehen auf den Servern von Pollinations. Deine Beschreibung wird dorthin geschickt. Dein API-Schlüssel und deine Galerie bleiben nur auf diesem Gerät.</div>
+
+<div class="card">
+  <div class="mode" id="modeBox"></div>
+  <label for="prompt">Was soll auf dem Bild sein?</label>
+  <textarea id="prompt" placeholder="z. B. Ein Schneidebrett aus Nussbaum und Ahorn auf einer Werkbank, warmes Licht"></textarea>
+  <div class="chips" id="examples" style="margin-top:10px"></div>
+
+  <label>Stil</label>
+  <div class="chips" id="styles"></div>
+
+  <label>Format</label>
+  <div class="chips" id="formats"></div>
+
+  <label for="negative">Was soll NICHT drauf sein? (optional)</label>
+  <input id="negative" placeholder="z. B. keine Menschen, kein Text">
+
+  <label for="seed">Seed (Zufallszahl, leer = zufällig)</label>
+  <input id="seed" inputmode="numeric" placeholder="leer lassen für Zufall">
+  <p class="small" id="seedInfo"></p>
+
+  <button class="primary" id="go">✨ Bild erstellen</button>
+  <div id="loading"><div class="spin"></div><p id="loadText">KI malt …</p><button class="danger" id="cancel">Abbrechen</button></div>
+  <p class="err" id="error"></p>
+</div>
+
+<div class="card" id="resultWrap">
+  <img id="resultImg" alt="Erstelltes KI-Bild">
+  <p class="small" id="resultInfo"></p>
+  <div class="row">
+    <button id="download">⬇️ Herunterladen</button>
+    <button id="share">📤 Teilen</button>
+    <button id="again" class="ghost">🔁 Nochmal</button>
+  </div>
+</div>
+
+<div class="card">
+  <h2>🖼️ Meine Bilder</h2>
+  <p class="small">Gespeichert nur auf diesem Gerät (max. 30, älteste werden gelöscht).</p>
+  <div class="gal" id="gallery"></div>
+  <p class="small" id="galEmpty">Noch keine Bilder.</p>
+</div>
+
+<div class="card hist">
+  <h2>🕘 Letzte Beschreibungen</h2>
+  <div id="history"></div>
+</div>
+
+<div class="card">
+  <details id="settingsBox">
+    <summary>⚙️ Einstellungen &amp; API-Schlüssel</summary>
+    <p class="small">Mit eigenem Schlüssel geht es schneller und in besserer Qualität. Nach der Registrierung gibt es kostenloses Quest-Guthaben – ist das leer, musst du warten oder Guthaben aufladen. Modelle und Guthaben können sich ändern.</p>
+    <label for="mode">Modus</label>
+    <select id="mode">
+      <option value="auto">Automatisch (Schlüssel wenn vorhanden, sonst kostenlos langsam)</option>
+      <option value="key">Nur mit Schlüssel</option>
+      <option value="classic">Nur kostenlos langsam (ohne Schlüssel)</option>
+    </select>
+    <label for="model">Modell (günstige zuerst)</label>
+    <select id="model">
+      <option value="tongyi-mai/z-image-turbo">Z-Image Turbo – günstig &amp; schnell</option>
+      <option value="black-forest-labs/flux.1-schnell">FLUX.1 Schnell – gute Qualität</option>
+      <option value="custom">Eigenes Modell eintragen …</option>
+    </select>
+    <input id="customModel" placeholder="Modellname, z. B. tongyi-mai/z-image-turbo" style="margin-top:8px;display:none">
+    <label for="apiKey">API-Schlüssel (beginnt mit sk_)</label>
+    <input id="apiKey" type="password" autocomplete="off" placeholder="sk_…">
+    <p class="small" id="keyState"></p>
+    <div class="row">
+      <button id="saveKey">Schlüssel speichern</button>
+      <button id="deleteKey" class="danger">Schlüssel löschen</button>
+    </div>
+    <h3>So bekommst du den kostenlosen Schlüssel</h3>
+    <ol>
+      <li>Öffne <a href="https://enter.pollinations.ai" target="_blank" rel="noopener">enter.pollinations.ai</a></li>
+      <li>Mit deinem GitHub-Konto anmelden (Random-mail).</li>
+      <li>Quest-Guthaben einsammeln, falls angeboten.</li>
+      <li>Auf <b>Keys</b> gehen und einen <b>secret key</b> erstellen (beginnt mit <code>sk_</code>).</li>
+      <li>Schlüssel kopieren und hier oben einfügen, dann „Schlüssel speichern“.</li>
+    </ol>
+    <p class="small">Ohne Schlüssel geht es auch: kostenloser Classic-Modus, aber nur etwa ein Bild alle 45 Sekunden, kleineres Modell, eventuell mit Logo.</p>
+  </details>
+</div>
+
+<script>
+'use strict';
+/* ===== Reine Logik (auch für Tests) ===== */
+var STYLES=[
+ {id:'foto',name:'📷 Foto realistisch',add:', photorealistic photo, natural light, high detail'},
+ {id:'holz',name:'🪵 Holz-Design',add:', beautiful woodworking design, solid wood, wood grain, workshop product photo'},
+ {id:'zeichnung',name:'✏️ Zeichnung',add:', detailed pencil drawing illustration'},
+ {id:'anime',name:'🌸 Anime',add:', anime style illustration, vibrant colors'},
+ {id:'3d',name:'🧊 3D',add:', 3d render, octane render, soft studio light'},
+ {id:'logo',name:'🔷 Logo',add:', minimalist logo design, flat vector, clean background, no text'},
+ {id:'wandbild',name:'🖼️ Wandbild',add:', stunning wall art poster, rich colors, gallery quality'},
+ {id:'keiner',name:'Kein Stil',add:''}
+];
+var FORMATS=[
+ {id:'quadrat',name:'⬛ Quadratisch',w:1024,h:1024,cw:768,ch:768},
+ {id:'hoch',name:'📱 Hoch',w:832,h:1216,cw:576,ch:1024},
+ {id:'quer',name:'🖥️ Quer',w:1216,h:832,cw:1024,ch:576}
+];
+var EXAMPLES=['Ein Schneidebrett aus Nussbaum und Ahorn auf einer Werkbank, warmes Licht','Gemütliche Holzwerkstatt mit Werkzeugen an der Wand','Berglandschaft bei Sonnenuntergang mit See','Ein Roboter aus Holz in einer Werkstatt','Katze mit Sonnenbrille am Strand'];
+function buildPrompt(text,styleId,negative){
+  var s=STYLES.filter(function(x){return x.id===styleId})[0]||STYLES[0];
+  var p=(text||'').trim()+s.add;
+  if(negative&&negative.trim())p+=', avoid: '+negative.trim();
+  return p;
+}
+function buildUrl(opts){
+  var f=FORMATS.filter(function(x){return x.id===opts.format})[0]||FORMATS[0];
+  var enc=encodeURIComponent(opts.prompt);
+  if(opts.mode==='key'){
+    return 'https://gen.pollinations.ai/image/'+enc+'?model='+encodeURIComponent(opts.model)+'&width='+f.w+'&height='+f.h+'&seed='+opts.seed;
+  }
+  return 'https://image.pollinations.ai/prompt/'+enc+'?width='+f.cw+'&height='+f.ch+'&seed='+opts.seed;
+}
+function errorMessage(status){
+  if(status===401||status===403)return 'Dein API-Schlüssel wurde nicht akzeptiert. Prüfe in den Einstellungen, ob er richtig eingetragen ist (beginnt mit sk_) – oder nutze den kostenlosen Modus ohne Schlüssel.';
+  if(status===402)return 'Dein Pollinations-Guthaben ist leer. Sammle auf enter.pollinations.ai neues Quest-Guthaben oder lade Guthaben auf – oder nutze den kostenlosen Modus ohne Schlüssel.';
+  if(status===429)return 'Zu viele Anfragen in kurzer Zeit. Warte bitte eine Minute und versuche es dann noch einmal.';
+  if(status===404)return 'Das gewählte Modell gibt es nicht (mehr). Wähle in den Einstellungen ein anderes Modell.';
+  if(status>=500)return 'Der KI-Server hat gerade ein Problem. Warte kurz und versuche es noch einmal.';
+  return 'Das hat nicht geklappt (Fehler '+status+'). Versuche es noch einmal oder wechsle den Modus in den Einstellungen.';
+}
+function pruneGallery(items,max){
+  var sorted=items.slice().sort(function(a,b){return b.ts-a.ts});
+  return {keep:sorted.slice(0,max),remove:sorted.slice(max)};
+}
+function effectiveMode(mode,hasKey){
+  if(mode==='classic')return 'classic';
+  if(mode==='key')return hasKey?'key':'none';
+  return hasKey?'key':'classic';
+}
+if(typeof module!=='undefined'&&module.exports){module.exports={STYLES:STYLES,FORMATS:FORMATS,buildPrompt:buildPrompt,buildUrl:buildUrl,errorMessage:errorMessage,pruneGallery:pruneGallery,effectiveMode:effectiveMode};}
+
+/* ===== App ===== */
+if(typeof document!=='undefined'){
+var $=function(id){return document.getElementById(id)};
+var state={style:'foto',format:'quadrat',busy:false,controller:null,lastBlob:null,lastMeta:null,timer:null,started:0};
+function lsGet(k,d){try{var v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function settings(){return lsGet('kibilder-settings',{mode:'auto',model:'tongyi-mai/z-image-turbo',customModel:''})}
+function apiKey(){return lsGet('kibilder-key','')}
+function modelName(){var s=settings();return s.model==='custom'?(s.customModel||'tongyi-mai/z-image-turbo'):s.model}
+function refreshMode(){
+  var m=effectiveMode(settings().mode,!!apiKey());
+  $('modeBox').innerHTML=m==='key'?'🟢 <b>Modus: mit deinem Schlüssel</b> · Modell: '+modelName():'🟡 <b>Modus: kostenlos ohne Schlüssel</b> · langsamer (ca. 1 Bild / 45 s), kleines Modell, evtl. Logo. Schlüssel in den Einstellungen eintragen für bessere Qualität.';
+  $('keyState').textContent=apiKey()?'✅ Schlüssel ist auf diesem Gerät gespeichert.':'Kein Schlüssel gespeichert.';
+}
+function chips(el,items,cur,cb){
+  el.innerHTML='';
+  items.forEach(function(it){
+    var b=document.createElement('button');b.className='chip'+(it.id===cur?' sel':'');b.textContent=it.name;
+    b.onclick=function(){cb(it.id)};el.appendChild(b);
+  });
+}
+function renderChips(){
+  chips($('styles'),STYLES,state.style,function(id){state.style=id;renderChips()});
+  chips($('formats'),FORMATS,state.format,function(id){state.format=id;renderChips()});
+  var ex=$('examples');ex.innerHTML='';
+  EXAMPLES.forEach(function(t){var b=document.createElement('button');b.className='chip';b.textContent='💡 '+t.slice(0,42)+'…';b.onclick=function(){$('prompt').value=t};ex.appendChild(b)});
+}
+function renderHistory(){
+  var h=lsGet('kibilder-history',[]);var el=$('history');el.innerHTML=h.length?'':'<p class="small">Noch nichts.</p>';
+  h.forEach(function(t){var b=document.createElement('button');b.textContent=t;b.onclick=function(){$('prompt').value=t;window.scrollTo(0,0)};el.appendChild(b)});
+}
+/* IndexedDB Galerie */
+function idb(){return new Promise(function(res,rej){
+  var r=indexedDB.open('kibilder',1);
+  r.onupgradeneeded=function(){r.result.createObjectStore('bilder',{keyPath:'id'})};
+  r.onsuccess=function(){res(r.result)};r.onerror=function(){rej(r.error)};
+})}
+function idbAll(){return idb().then(function(db){return new Promise(function(res,rej){
+  var q=db.transaction('bilder').objectStore('bilder').getAll();
+  q.onsuccess=function(){res(q.result||[])};q.onerror=function(){rej(q.error)};
+})})}
+function idbPut(item){return idb().then(function(db){return new Promise(function(res,rej){
+  var q=db.transaction('bilder','readwrite').objectStore('bilder').put(item);
+  q.onsuccess=function(){res()};q.onerror=function(){rej(q.error)};
+})})}
+function idbDel(id){return idb().then(function(db){return new Promise(function(res){
+  var q=db.transaction('bilder','readwrite').objectStore('bilder').delete(id);
+  q.onsuccess=function(){res()};q.onerror=function(){res()};
+})})}
+function saveToGallery(blob,meta){
+  var item={id:Date.now()+'-'+Math.random().toString(36).slice(2,7),ts:Date.now(),blob:blob,prompt:meta.prompt,style:meta.style,format:meta.format,seed:meta.seed,mode:meta.mode,model:meta.model||''};
+  return idbPut(item).then(idbAll).then(function(all){
+    var p=pruneGallery(all,30);
+    return Promise.all(p.remove.map(function(x){return idbDel(x.id)})).then(renderGallery);
+  }).catch(function(){});
+}
+function blobUrl(b){return URL.createObjectURL(b)}
+function renderGallery(){
+  return idbAll().then(function(all){
+    var items=pruneGallery(all,30).keep;var g=$('gallery');g.innerHTML='';
+    $('galEmpty').style.display=items.length?'none':'block';
+    items.forEach(function(it){
+      var fig=document.createElement('figure');
+      var img=document.createElement('img');img.src=blobUrl(it.blob);img.alt=it.prompt;
+      var cap=document.createElement('figcaption');cap.textContent=it.prompt+' · Seed '+it.seed;
+      var row=document.createElement('div');row.className='row';
+      var dl=document.createElement('button');dl.textContent='⬇️';dl.onclick=function(){downloadBlob(it.blob,'ki-bild-'+it.seed+'.jpg')};
+      var reuse=document.createElement('button');reuse.textContent='↩️ Text';reuse.onclick=function(){$('prompt').value=it.prompt;$('seed').value=it.seed;window.scrollTo(0,0)};
+      var del=document.createElement('button');del.textContent='🗑️';del.className='danger';del.onclick=function(){idbDel(it.id).then(renderGallery)};
+      row.appendChild(dl);row.appendChild(reuse);row.appendChild(del);
+      fig.appendChild(img);fig.appendChild(cap);fig.appendChild(row);g.appendChild(fig);
+    });
+  }).catch(function(){$('galEmpty').textContent='Galerie auf diesem Gerät nicht verfügbar.'});
+}
+function downloadBlob(blob,name){
+  if(window.AndroidSave&&window.AndroidSave.save){
+    var r=new FileReader();r.onload=function(){window.AndroidSave.save(String(r.result).split(',')[1]||'',name);alert('✅ Bild gespeichert (App-Ordner Downloads).')};r.readAsDataURL(blob);return;
+  }
+  var a=document.createElement('a');a.href=blobUrl(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();
+}
+function showError(msg){var e=$('error');e.textContent='⚠️ '+msg;e.style.display='block'}
+function setBusy(b){
+  state.busy=b;$('go').disabled=b;$('loading').style.display=b?'block':'none';
+  if(b){state.started=Date.now();state.timer=setInterval(function(){
+    var s=Math.round((Date.now()-state.started)/1000);
+    $('loadText').textContent='KI malt … '+s+' s'+(s>20?' (kann bis zu einer Minute dauern)':'');
+  },500)}else if(state.timer){clearInterval(state.timer);state.timer=null}
+}
+function generate(){
+  if(state.busy)return;
+  var text=$('prompt').value.trim();
+  $('error').style.display='none';
+  if(!text){showError('Schreib zuerst, was auf dem Bild sein soll.');return}
+  var mode=effectiveMode(settings().mode,!!apiKey());
+  if(mode==='none'){showError('Du hast „Nur mit Schlüssel“ gewählt, aber keinen Schlüssel gespeichert. Trage ihn in den Einstellungen ein oder wechsle den Modus.');$('settingsBox').open=true;return}
+  var seedVal=parseInt($('seed').value,10);
+  var seed=isNaN(seedVal)?Math.floor(Math.random()*1000000000):seedVal;
+  var full=buildPrompt(text,state.style,$('negative').value);
+  var url=buildUrl({mode:mode,prompt:full,format:state.format,seed:seed,model:modelName()});
+  var headers={};if(mode==='key')headers['Authorization']='Bearer '+apiKey();
+  state.controller=('AbortController' in window)?new AbortController():null;
+  setBusy(true);
+  fetch(url,{headers:headers,signal:state.controller?state.controller.signal:undefined})
+  .then(function(r){
+    if(!r.ok){return r.text().catch(function(){return ''}).then(function(){throw {status:r.status}})}
+    return r.blob();
+  })
+  .then(function(blob){
+    if(!blob||blob.size<1000||(blob.type&&blob.type.indexOf('image')!==0))throw {status:0,msg:'Der Server hat kein Bild geschickt. Versuche es noch einmal.'};
+    state.lastBlob=blob;
+    state.lastMeta={prompt:text,style:state.style,format:state.format,seed:seed,mode:mode,model:mode==='key'?modelName():''};
+    $('resultImg').src=blobUrl(blob);
+    $('resultWrap').style.display='block';
+    $('resultInfo').textContent='Seed: '+seed+' · '+(mode==='key'?'Modell: '+modelName():'Kostenloser Modus')+' · Mit gleichem Text + Seed kommt ein ähnliches Bild heraus.';
+    $('seedInfo').textContent='Letzter Seed: '+seed+' (eintragen zum Wiederverwenden)';
+    var h=lsGet('kibilder-history',[]).filter(function(x){return x!==text});h.unshift(text);lsSet('kibilder-history',h.slice(0,12));renderHistory();
+    if(navigator.vibrate)navigator.vibrate(60);
+    return saveToGallery(blob,state.lastMeta);
+  })
+  .catch(function(e){
+    if(e&&e.name==='AbortError')showError('Abgebrochen.');
+    else if(e&&e.status)showError(errorMessage(e.status));
+    else if(e&&e.msg)showError(e.msg);
+    else showError('Keine Verbindung zum KI-Server. Prüfe dein Internet und versuche es noch einmal.');
+  })
+  .then(function(){setBusy(false)});
+}
+$('go').onclick=generate;
+$('again').onclick=generate;
+$('cancel').onclick=function(){if(state.controller)state.controller.abort()};
+$('download').onclick=function(){if(state.lastBlob)downloadBlob(state.lastBlob,'ki-bild-'+(state.lastMeta?state.lastMeta.seed:'')+'.jpg')};
+$('share').onclick=function(){
+  if(!state.lastBlob)return;
+  var file=new File([state.lastBlob],'ki-bild.jpg',{type:state.lastBlob.type||'image/jpeg'});
+  if(navigator.canShare&&navigator.canShare({files:[file]})){navigator.share({files:[file],title:'KI-Bild'}).catch(function(){})}
+  else if(navigator.share){navigator.share({title:'KI-Bild',text:state.lastMeta?state.lastMeta.prompt:''}).catch(function(){})}
+  else showError('Teilen geht auf diesem Gerät nicht – nutze „Herunterladen“.');
+};
+/* Einstellungen */
+function loadSettings(){
+  var s=settings();$('mode').value=s.mode;$('model').value=s.model;$('customModel').value=s.customModel||'';
+  $('customModel').style.display=s.model==='custom'?'block':'none';
+  $('apiKey').value=apiKey()?'••••••••••••':'';
+  refreshMode();
+}
+function persistSettings(){
+  lsSet('kibilder-settings',{mode:$('mode').value,model:$('model').value,customModel:$('customModel').value.trim()});
+  $('customModel').style.display=$('model').value==='custom'?'block':'none';
+  refreshMode();
+}
+$('mode').onchange=persistSettings;$('model').onchange=persistSettings;$('customModel').onchange=persistSettings;
+$('saveKey').onclick=function(){
+  var v=$('apiKey').value.trim();
+  if(!v||v.indexOf('•')===0){showError('Füge zuerst deinen Schlüssel ein (beginnt mit sk_).');return}
+  lsSet('kibilder-key',v);$('apiKey').value='••••••••••••';refreshMode();
+  $('error').style.display='none';alert('✅ Schlüssel gespeichert – nur auf diesem Gerät.');
+};
+$('deleteKey').onclick=function(){try{localStorage.removeItem('kibilder-key')}catch(e){}$('apiKey').value='';refreshMode()};
+renderChips();renderHistory();loadSettings();renderGallery();
+if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0){navigator.serviceWorker.register('sw.js').catch(function(){})}
+}
+</script>
+</body>
+</html>
